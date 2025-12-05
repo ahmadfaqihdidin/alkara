@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV. Alkara Lintas Persada | Corporate Profile</title>
+    <meta name="description" content="Mitra strategis dalam solusi alat berat, rekayasa industri, dan transformasi digital.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B1120',    /* Deep Navy - Authority */
+                            primary: '#0369A1',  /* Professional Blue */
+                            secondary: '#334155', /* Slate 700 - Subtitles */
+                            accent: '#F59E0B',   /* Amber 500 - Highlight */
+                            surface: '#F8FAFC',  /* Very Light Blue/Gray Background */
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'fade-in-up-delay': 'fadeInUp 0.8s ease-out 0.2s forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Modern Gradient Hero */
+        .hero-bg {
+            background-image: linear-gradient(to right, rgba(11, 17, 32, 0.92), rgba(11, 17, 32, 0.8)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        /* Navbar Transitions */
+        .nav-scrolled {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.1);
+            padding-top: 1rem !important;
+            padding-bottom: 1rem !important;
+        }
+
+        .nav-scrolled .nav-link { color: #475569 !important; }
+        .nav-scrolled .nav-link:hover { color: #0369A1 !important; }
+        .nav-scrolled .logo-text { color: #0F172A !important; }
+        .nav-scrolled .logo-sub { color: #64748B !important; }
+        .nav-scrolled .btn-primary { background-color: #0369A1 !important; color: white !important; }
+
+        .nav-transparent .nav-link { color: rgba(255, 255, 255, 0.9) !important; }
+        .nav-transparent .nav-link:hover { color: #ffffff !important; }
+        .nav-transparent .logo-text { color: white !important; }
+        .nav-transparent .logo-sub { color: rgba(255, 255, 255, 0.8) !important; }
+    </style>
+</head>
+<body class="bg-brand-surface text-slate-800 font-sans antialiased selection:bg-brand-primary selection:text-white">
+
+    <!-- TOP BAR (Info Strip) -->
+    <div class="bg-brand-dark text-slate-400 text-[11px] font-medium py-3 px-6 hidden md:block border-b border-gray-800 z-50 relative">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex gap-8 tracking-wide">
+                <span class="flex items-center hover:text-white transition cursor-default"><i class="fas fa-map-marker-alt mr-2 text-brand-primary"></i> Balikpapan Selatan, Indonesia</span>
+                <span class="flex items-center hover:text-white transition cursor-default"><i class="fas fa-phone mr-2 text-brand-primary"></i> +62 812 7175757</span>
+                <span class="flex items-center hover:text-white transition cursor-default"><i class="fas fa-envelope mr-2 text-brand-primary"></i> cvalkaralintaspersada@gmail.com</span>
+            </div>
+            <div class="flex gap-4 items-center">
+                <span class="text-brand-accent font-bold uppercase text-[10px] tracking-widest border border-brand-accent/30 px-2 py-0.5 rounded">Verified Supplier</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 py-6 nav-transparent">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center">
+                <!-- Logo Branding -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="bg-brand-primary p-2.5 rounded shadow-lg text-white font-heading font-black text-xl tracking-tighter">
+                        AL
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="logo-text font-heading font-bold text-xl leading-none tracking-tight transition-colors duration-300 group-hover:text-brand-primary">ALKARA</span>
+                        <span class="logo-sub text-[10px] tracking-[0.25em] uppercase font-bold transition-colors duration-300">Lintas Persada</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-10 text-sm font-semibold tracking-wide">
+                    <a href="#about" class="nav-link transition-all duration-300 border-b-2 border-transparent hover:border-brand-primary pb-1">Tentang Kami</a>
+                    <a href="#services" class="nav-link transition-all duration-300 border-b-2 border-transparent hover:border-brand-primary pb-1">Layanan</a>
+                    <a href="#projects" class="nav-link transition-all duration-300 border-b-2 border-transparent hover:border-brand-primary pb-1">Portofolio</a>
+                    <a href="#contact" class="nav-link transition-all duration-300 border-b-2 border-transparent hover:border-brand-primary pb-1">Kontak</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/628127175757" target="_blank" class="btn-primary bg-brand-primary hover:bg-sky-700 text-white text-xs font-bold py-3 px-7 rounded shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-0.5 uppercase tracking-wider">
+                        <i class="fab fa-whatsapp mr-2 text-base"></i> Hubungi Kami
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus:outline-none transition-transform active:scale-95">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white shadow-2xl border-t border-gray-100 md:hidden animate-fade-in-up">
+            <div class="flex flex-col p-6 space-y-4 text-brand-dark font-medium">
+                <a href="#about" class="hover:text-brand-primary py-2 border-b border-gray-50">Tentang Kami</a>
+                <a href="#services" class="hover:text-brand-primary py-2 border-b border-gray-50">Layanan</a>
+                <a href="#projects" class="hover:text-brand-primary py-2 border-b border-gray-50">Portofolio</a>
+                <a href="#contact" class="bg-brand-primary text-white py-3.5 rounded text-center font-bold shadow-md">Hubungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-bg h-screen min-h-[650px] flex items-center relative">
+        <div class="max-w-7xl mx-auto px-6 w-full relative z-10 pt-16">
+            <div class="max-w-4xl">
+                <!-- Badge -->
+                <div class="opacity-0 animate-fade-in-up inline-flex items-center gap-2.5 bg-white/5 backdrop-blur-md border border-white/10 text-sky-200 text-[11px] font-bold px-4 py-2 rounded-full mb-8 uppercase tracking-widest shadow-sm">
+                    <span class="relative flex h-2 w-2">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-accent opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-accent"></span>
+                    </span>
+                    Engineering & Digital Solutions
+                </div>
+                
+                <!-- Headline -->
+                <h1 class="opacity-0 animate-fade-in-up font-heading font-extrabold text-4xl md:text-6xl lg:text-7xl text-white leading-[1.1] mb-8 drop-shadow-2xl">
+                    Sinergi Keahlian <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-sky-200 to-white">Teknik & Teknologi.</span>
+                </h1>
+                
+                <!-- Subheadline -->
+                <p class="opacity-0 animate-fade-in-up-delay text-lg text-slate-300 mb-12 leading-relaxed max-w-2xl font-light pl-6 border-l-2 border-brand-primary/50">
+                    Menghadirkan solusi terintegrasi mulai dari perbaikan alat berat presisi tinggi hingga pengembangan ekosistem digital dan simulator pelatihan industri modern.
+                </p>
+                
+                <!-- Actions -->
+                <div class="opacity-0 animate-fade-in-up-delay flex flex-col sm:flex-row gap-5">
+                    <a href="#services" class="group bg-brand-primary text-white hover:bg-sky-600 font-bold py-4 px-10 rounded shadow-[0_0_25px_-5px_rgba(3,105,161,0.5)] flex items-center justify-center gap-3 transition-all transform hover:-translate-y-1">
+                        Jelajahi Solusi
+                        <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#about" class="group border border-white/20 hover:bg-white/10 text-white font-bold py-4 px-10 rounded flex items-center justify-center gap-3 backdrop-blur-sm transition-all">
+                        Tentang Alkara
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/30 animate-bounce">
+            <i class="fas fa-chevron-down text-xl"></i>
+        </div>
+    </header>
+
+    <!-- CORPORATE OVERVIEW -->
+    <section id="about" class="py-24 px-6 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div class="relative order-2 lg:order-1">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-brand-primary/10 rounded-full blur-3xl"></div>
+                
+                <h4 class="flex items-center gap-2 text-brand-primary font-bold uppercase tracking-widest text-xs mb-4">
+                    <span class="w-8 h-[2px] bg-brand-primary"></span>
+                    Profil Perusahaan
+                </h4>
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-brand-dark mb-8 leading-tight">
+                    Mitra Terpercaya untuk <br>Efisiensi Industri.
+                </h2>
+                
+                <div class="prose prose-lg text-slate-600 mb-10 text-justify">
+                    <p class="mb-4">
+                        <strong>CV. Alkara Lintas Persada</strong> berdiri sebagai respon terhadap kebutuhan industri yang menuntut presisi mekanikal dan adaptasi digital. Kami bukan sekadar penyedia jasa, melainkan mitra strategis dalam menjaga reliabilitas aset alat berat dan mengakselerasi transformasi digital perusahaan Anda.
+                    </p>
+                    <p>
+                        Dengan memadukan pengalaman lapangan dalam <em>heavy equipment maintenance</em> dan inovasi <em>software development</em>, kami memberikan solusi <em>end-to-end</em> yang efektif, efisien, dan berkelanjutan.
+                    </p>
+                </div>
+
+                <!-- Vision Mission Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-brand-surface p-6 rounded-xl border border-slate-100 hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-10 h-10 bg-brand-primary/10 rounded-lg flex items-center justify-center mb-4 text-brand-primary">
+                            <i class="fas fa-eye text-lg"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-brand-dark mb-2 text-lg">Visi Kami</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Menjadi penyedia solusi industri terintegrasi yang berorientasi mutlak pada kepuasan & keberhasilan mitra.</p>
+                    </div>
+                    <div class="bg-brand-surface p-6 rounded-xl border border-slate-100 hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-10 h-10 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-4 text-brand-accent">
+                            <i class="fas fa-crosshairs text-lg"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-brand-dark mb-2 text-lg">Misi Kami</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Menghadirkan layanan profesional, respon cepat, dan solusi biaya efektif demi hubungan bisnis jangka panjang.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative h-full min-h-[500px] order-1 lg:order-2 group">
+                <div class="absolute inset-0 bg-brand-dark rounded-2xl transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Industrial Excellence" class="relative z-10 rounded-2xl shadow-2xl w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700">
+                
+                <!-- Experience Badge -->
+                <div class="absolute bottom-8 -left-8 z-20 bg-white p-6 rounded-lg shadow-xl border-l-4 border-brand-accent animate-fade-in-up">
+                    <p class="text-4xl font-heading font-black text-brand-dark">Multi</p>
+                    <p class="text-sm font-bold text-slate-500 uppercase tracking-wider">Disciplinary Expert</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRATEGIC DIVISIONS (Services) -->
+    <section id="services" class="py-24 bg-brand-surface relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20 max-w-3xl mx-auto">
+                <h4 class="text-brand-gray font-bold uppercase tracking-widest text-xs mb-4">Divisi Strategis</h4>
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-brand-dark mb-6">Layanan Terintegrasi</h2>
+                <div class="h-1.5 w-24 bg-brand-primary mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-600 text-lg">Kami mengelompokkan keahlian kami dalam dua pilar utama untuk memberikan fokus layanan terbaik.</p>
+            </div>
+
+            <!-- DIVISION 1: INDUSTRIAL & MECHANICAL -->
+            <div class="mb-16">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-10 h-10 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold text-lg">1</div>
+                    <h3 class="text-2xl font-heading font-bold text-brand-dark">Industrial & Heavy Equipment</h3>
+                    <div class="h-px bg-slate-200 flex-grow ml-4"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                        <div class="w-14 h-14 bg-sky-50 text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-lg text-brand-dark mb-3">Repair & Fabrication</h4>
+                        <p class="text-sm text-slate-500 leading-relaxed">Spesialisasi perbaikan komponen alat berat, fabrikasi struktur, dan layanan <em>Site Support Agreement</em> untuk menjamin ketersediaan unit.</p>
+                    </div>
+
+                    <!-- Service Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                        <div class="w-14 h-14 bg-sky-50 text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-lg text-brand-dark mb-3">Industrial Supplier</h4>
+                        <p class="text-sm text-slate-500 leading-relaxed">Rantai pasok terpercaya untuk <em>Spare Part</em> OEM/Genuine, <em>Consumable Supply</em>, dan kebutuhan logistik pertambangan.</p>
+                    </div>
+
+                    <!-- Service Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                        <div class="w-14 h-14 bg-sky-50 text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-lg text-brand-dark mb-3">Electric Motor Specialist</h4>
+                        <p class="text-sm text-slate-500 leading-relaxed">Layanan ahli untuk <em>Rewinding</em>, perbaikan, dan perawatan motor listrik industri dengan standar presisi tinggi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIVISION 2: TECHNOLOGY & DIGITAL -->
+            <div>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-10 h-10 bg-brand-accent text-white rounded-full flex items-center justify-center font-bold text-lg">2</div>
+                    <h3 class="text-2xl font-heading font-bold text-brand-dark">Technology & Digital Transformation</h3>
+                    <div class="h-px bg-slate-200 flex-grow ml-4"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Tech Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-brand-accent group">
+                        <div class="mb-4 text-brand-accent text-3xl group-hover:scale-110 transition-transform origin-left">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-base text-brand-dark mb-2">IT System Builder</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Perancangan infrastruktur IT, perakitan Hardware <em>Custom</em>, serta instalasi LAN & Networking yang stabil dan aman.</p>
+                    </div>
+
+                    <!-- Tech Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-brand-accent group">
+                        <div class="mb-4 text-brand-accent text-3xl group-hover:scale-110 transition-transform origin-left">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-base text-brand-dark mb-2">System Developer</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Pengembangan sistem manajemen terpadu: <strong>HSE, HRGA, Plant Maintenance</strong>, hingga <strong>Fleet Management System</strong> berbasis web/app.</p>
+                    </div>
+
+                    <!-- Tech Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-brand-accent group">
+                        <div class="mb-4 text-brand-accent text-3xl group-hover:scale-110 transition-transform origin-left">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-base text-brand-dark mb-2">DMS & FMS Tools</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Implementasi <em>Document Management System</em> (DMS) dan <em>Fleet Management</em> (FMS) untuk efisiensi data operasional.</p>
+                    </div>
+
+                    <!-- Tech Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-brand-accent group">
+                        <div class="mb-4 text-brand-accent text-3xl group-hover:scale-110 transition-transform origin-left">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-base text-brand-dark mb-2">Simulator & Training</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Layanan komprehensif (Setup, Repair, Maintenance) untuk <strong>Training Simulator</strong> alat berat & pengembangan modul <strong>Digital Learning</strong>.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="py-24 px-6 max-w-7xl mx-auto border-t border-slate-200">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+            <div>
+                <h4 class="text-brand-gray font-bold uppercase tracking-widest text-xs mb-2">Portofolio Unggulan</h4>
+                <h2 class="font-heading font-bold text-3xl text-brand-dark">Jejak Karya Kami</h2>
+            </div>
+            <a href="#" class="hidden md:flex items-center text-brand-primary font-bold hover:text-sky-700 transition mt-4 md:mt-0 group text-sm">
+                Lihat Semua Proyek <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div class="group relative overflow-hidden rounded-xl bg-brand-dark aspect-[4/3] shadow-lg cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1555676340-9a4f49354009?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Simulator VSIM" class="w-full h-full object-cover opacity-90 group-hover:scale-110 transition duration-700 ease-in-out">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                    <span class="text-brand-accent text-xs font-bold uppercase tracking-wider mb-2 block">Maintenance Simulator</span>
+                    <h3 class="text-white font-heading font-bold text-xl mb-1">VSIM Menina Project</h3>
+                    <p class="text-slate-300 text-xs opacity-0 group-hover:opacity-100 transition duration-500 delay-100">Perbaikan sistem visual dan kalibrasi motion base.</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="group relative overflow-hidden rounded-xl bg-brand-dark aspect-[4/3] shadow-lg cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hardware Repair" class="w-full h-full object-cover opacity-90 group-hover:scale-110 transition duration-700 ease-in-out">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                    <span class="text-brand-accent text-xs font-bold uppercase tracking-wider mb-2 block">Hardware Service</span>
+                    <h3 class="text-white font-heading font-bold text-xl mb-1">Motion Base & PC Box</h3>
+                    <p class="text-slate-300 text-xs opacity-0 group-hover:opacity-100 transition duration-500 delay-100">Deep cleaning, troubleshooting, dan penggantian komponen vital.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="group relative overflow-hidden rounded-xl bg-brand-dark aspect-[4/3] shadow-lg cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Assembly" class="w-full h-full object-cover opacity-90 group-hover:scale-110 transition duration-700 ease-in-out">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                    <span class="text-brand-accent text-xs font-bold uppercase tracking-wider mb-2 block">Installation</span>
+                    <h3 class="text-white font-heading font-bold text-xl mb-1">Simulator Assembly</h3>
+                    <p class="text-slate-300 text-xs opacity-0 group-hover:opacity-100 transition duration-500 delay-100">Perakitan unit simulator baru dan relokasi sistem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BADGE -->
+    <section class="py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+             <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div>
+                    <h4 class="font-heading font-bold text-lg text-brand-dark">Legalitas & Kepatuhan</h4>
+                    <p class="text-sm text-slate-500">Kami beroperasi dengan standar kepatuhan administrasi penuh.</p>
+                </div>
+                <div class="flex gap-4">
+                    <span class="flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-full text-xs font-bold border border-green-100">
+                        <i class="fas fa-check-circle"></i> NPWP Registered
+                    </span>
+                    <span class="flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-full text-xs font-bold border border-green-100">
+                        <i class="fas fa-check-circle"></i> NIB Verified
+                    </span>
+                </div>
+             </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-brand-dark text-slate-300 pt-24 pb-10 border-t-4 border-brand-primary">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <!-- Brand Column -->
+            <div class="lg:col-span-1">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="bg-brand-primary text-white p-2 rounded font-bold">AL</div>
+                    <span class="font-heading font-bold text-xl text-white tracking-tight">CV. ALKARA</span>
+                </div>
+                <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                    Solusi satu atap untuk keandalan alat berat dan inovasi digital. Mengabdi pada kualitas sejak hari pertama.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-8 h-8 rounded bg-slate-800 flex items-center justify-center text-white hover:bg-brand-primary transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 rounded bg-slate-800 flex items-center justify-center text-white hover:bg-brand-primary transition"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Links Column -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-widest text-xs mb-6">Navigasi</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#about" class="hover:text-brand-primary transition flex items-center gap-2"><i class="fas fa-angle-right text-brand-primary text-xs"></i> Tentang Kami</a></li>
+                    <li><a href="#services" class="hover:text-brand-primary transition flex items-center gap-2"><i class="fas fa-angle-right text-brand-primary text-xs"></i> Layanan Industri</a></li>
+                    <li><a href="#services" class="hover:text-brand-primary transition flex items-center gap-2"><i class="fas fa-angle-right text-brand-primary text-xs"></i> Solusi Digital</a></li>
+                    <li><a href="#projects" class="hover:text-brand-primary transition flex items-center gap-2"><i class="fas fa-angle-right text-brand-primary text-xs"></i> Portofolio</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="lg:col-span-2">
+                <h4 class="text-white font-bold uppercase tracking-widest text-xs mb-6">Kantor & Kontak</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm">
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-brand-primary"></i>
+                            <p class="text-slate-400">Jl. Jendral Sudirman No. 43 RT 02<br>Damai Bahagia, Balikpapan Selatan<br>76115, Kalimantan Timur</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-phone text-brand-primary"></i>
+                            <p class="text-slate-400 font-mono">+62 812 7175757</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-brand-primary"></i>
+                            <p class="text-slate-400">cvalkaralintaspersada@gmail.com</p>
+                        </div>
+                        <a href="mailto:cvalkaralintaspersada@gmail.com" class="inline-block mt-2 text-brand-primary font-bold hover:text-white transition text-xs uppercase tracking-wide border-b border-brand-primary pb-0.5">
+                            Kirim Penawaran Kerjasama
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+            <p>&copy; 2025 CV. Alkara Lintas Persada. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Navbar -->
+    <script>
+        const navbar = document.getElementById('navbar');
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+                navbar.classList.remove('nav-transparent', 'py-6');
+                navbar.classList.add('py-3');
+            } else {
+                navbar.classList.remove('nav-scrolled', 'py-3');
+                navbar.classList.add('nav-transparent', 'py-6');
+            }
+        });
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+    </script>
+</body>
+</html>
